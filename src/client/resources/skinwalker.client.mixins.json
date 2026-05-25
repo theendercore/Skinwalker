@@ -4,7 +4,7 @@
   "package": "com.theendercore.skinwalker.mixin.client",
   "compatibilityLevel": "JAVA_21",
   "client": [
-    "ExampleMixin"
+    "AbstractClientPlayerMixin"
   ],
   "injectors": {
     "defaultRequire": 1
